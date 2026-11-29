@@ -1,1 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: OCPBP Architecture & Releases
+    url: https://ocpbp.patchcraft.dev/
+    about: OpenCore Post-Boot Patcher architecture docs, Recovery instructions, and releases.

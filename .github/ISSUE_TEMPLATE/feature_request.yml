@@ -1,0 +1,20 @@
+name: Feature request
+description: Propose a Recovery patching capability or hardware target for OCPBP
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Target Recovery environment or hardware use case
+      description: Describe the offline patching workflow or hardware model you want supported.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Outline the expected USB staging or Recovery patch behavior.
+    validations:
+      required: true
