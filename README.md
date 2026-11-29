@@ -1,8 +1,9 @@
-> **OpenCore Post-Boot Patcher (`OCPBP`)**
+> **Archived — Merged into [`cook0001/OpenCore-Legacy-Patcher`](https://github.com/cook0001/OpenCore-Legacy-Patcher)**
 >
-> Offline Recovery-bootable USB root-patching system built on the OCLP `macpro61-tahoe` baseline to eliminate post-install SSH workarounds on unsupported Macs.
-> - **Status & Architecture Site**: [ocpbp.patchcraft.dev](https://ocpbp.patchcraft.dev/)
-> - **Architecture & Refactor Plan**: [docs/OCPBP-ARCHITECTURE.md](./docs/OCPBP-ARCHITECTURE.md)
+> OpenCore Post-Boot Patcher (`OCPBP`) has been merged into [`cook0001/OpenCore-Legacy-Patcher`](https://github.com/cook0001/OpenCore-Legacy-Patcher) as a separate dual-variant build (`--build-variant ocpbp`), keeping regular OCLP builds separate while shipping current kext/Tahoe/GUI fixes together.
+> - **Notarized OCPBP Releases**: [3.0.0-rc.5-patchcraft.1-ocpbp.1](https://github.com/cook0001/OpenCore-Legacy-Patcher/releases/tag/3.0.0-rc.5-patchcraft.1-ocpbp.1)
+> - **Recovery Workflow Guide & Progress**: [ocpbp.patchcraft.dev](https://ocpbp.patchcraft.dev/)
+> - **Active Repository & Architecture**: [cook0001/OpenCore-Legacy-Patcher](https://github.com/cook0001/OpenCore-Legacy-Patcher) · [docs/OCPBP-ARCHITECTURE.md](https://github.com/cook0001/OpenCore-Legacy-Patcher/blob/main/docs/OCPBP-ARCHITECTURE.md)
 > - **Related Tracks**: [oclp.patchcraft.dev](https://oclp.patchcraft.dev/) · [OpenCore-Patcher-GoldenGate](https://github.com/cook0001/OpenCore-Patcher-GoldenGate) · **Upstream Base**: [dortania/OpenCore-Legacy-Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher)
 
 ---

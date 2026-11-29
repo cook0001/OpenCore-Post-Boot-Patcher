@@ -4,6 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: weekly
+    ignore:
+      # wxPython 4.2.2 is the final PyPI release with macOS universal2 wheels.
+      - dependency-name: "wxpython"
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
